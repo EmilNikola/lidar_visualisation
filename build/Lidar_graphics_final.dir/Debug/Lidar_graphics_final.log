@@ -1,0 +1,15 @@
+﻿  Building Custom Rule C:/Users/emiln/source/repos/Lidar_graphics_final/CMakeLists.txt
+  Microsoft (R) C/C++ Optimizing Compiler Version 19.32.31342 for x64
+  Copyright (C) Microsoft Corporation.  All rights reserved.
+  cl /c /IC:\Users\emiln\Documents\programming\Include /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\"Debug\"" /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /std:c++17 /Fo"Lidar_graphics_final.dir\Debug\\" /Fd"Lidar_graphics_final.dir\Debug\vc143.pdb" /external:W1 /Gd /TP /errorReport:prompt ..\src\data_processing.cpp C:\Users\emiln\source\repos\Lidar_graphics_final\src\main.cpp C:\Users\emiln\source\repos\Lidar_graphics_final\src\Shader.cpp C:\Users\emiln\source\repos\Lidar_graphics_final\src\Camera.cpp C:\Users\emiln\source\repos\Lidar_graphics_final\src\stb_image.cpp
+  data_processing.cpp
+  main.cpp
+  Shader.cpp
+  Camera.cpp
+  stb_image.cpp
+  Generating Code...
+  Microsoft (R) C/C++ Optimizing Compiler Version 19.32.31342 for x64
+  Copyright (C) Microsoft Corporation.  All rights reserved.
+  cl /c /IC:\Users\emiln\Documents\programming\Include /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\"Debug\"" /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Lidar_graphics_final.dir\Debug\\" /Fd"Lidar_graphics_final.dir\Debug\vc143.pdb" /external:W1 /Gd /TC /errorReport:prompt C:\Users\emiln\Documents\programming\src\glad.c
+  glad.c
+  Lidar_graphics_final.vcxproj -> C:\Users\emiln\source\repos\Lidar_graphics_final\build\Debug\Lidar_graphics_final.exe

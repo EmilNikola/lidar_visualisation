@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\emiln\source\repos\Lidar_graphics_final\build\CMakeFiles\7b4b8d2412d4da631bc5d52908825c30\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{A2693A48-7318-3312-B273-0C24E392C319}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

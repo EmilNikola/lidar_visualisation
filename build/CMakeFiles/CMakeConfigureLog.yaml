@@ -1,0 +1,288 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Users/emiln/Documents/programming/cmake-3.30.4-windows-x86_64/share/cmake-3.30/Modules/CMakeDetermineSystem.cmake:205 (message)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      The system is: Windows - 10.0.22621 - AMD64
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Users/emiln/Documents/programming/cmake-3.30.4-windows-x86_64/share/cmake-3.30/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Users/emiln/Documents/programming/cmake-3.30.4-windows-x86_64/share/cmake-3.30/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Users/emiln/Documents/programming/cmake-3.30.4-windows-x86_64/share/cmake-3.30/Modules/CMakeDetermineCCompiler.cmake:123 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      MSBuild verze 17.11.9+a69bbaaf5 pro .NET Framework
+      VytvĂˇĹ™enĂ­ sestavenĂ­ bylo zahĂˇjeno 30.09.2024 14:24:09.
+      
+      Projekt C:\\Users\\emiln\\source\\repos\\Lidar_graphics_final\\build\\CMakeFiles\\3.30.4\\CompilerIdC\\CompilerIdC.vcxproj v uzlu 1 (vĂ˝chozĂ­ cĂ­le).
+      PrepareForBuild:
+        ProbĂ­hĂˇ vytvĂˇĹ™enĂ­ adresĂˇĹ™e Debug\\.
+        StrukturovanĂ˝ vĂ˝stup je povolenĂ˝. FormĂˇtovĂˇnĂ­ diagnostiky kompilĂˇtoru bude odrĂˇĹľet hierarchii chyb. DalĹˇĂ­ podrobnosti najdete na https://aka.ms/cpp/structured-output.
+        ProbĂ­hĂˇ vytvĂˇĹ™enĂ­ adresĂˇĹ™e Debug\\CompilerIdC.tlog\\.
+      InitializeBuildStatus:
+        ProbĂ­hĂˇ vytvĂˇĹ™enĂ­ souboru Debug\\CompilerIdC.tlog\\unsuccessfulbuild v dĹŻsledku zadĂˇnĂ­ AlwaysCreate.
+        ProbĂ­hĂˇ aktualizace ÄŤasovĂ©ho razĂ­tka pro Debug\\CompilerIdC.tlog\\unsuccessfulbuild.
+      ClCompile:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc143.pdb" /external:W0 /Gd /TC /FC /errorReport:queue CMakeCCompilerId.c
+        CMakeCCompilerId.c
+      Link:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdC.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdC.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdC.lib" /MACHINE:X64 Debug\\CMakeCCompilerId.obj
+        CompilerIdC.vcxproj -> C:\\Users\\emiln\\source\\repos\\Lidar_graphics_final\\build\\CMakeFiles\\3.30.4\\CompilerIdC\\CompilerIdC.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_C_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_C_COMPILER=C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        ProbĂ­hĂˇ odstraĹ\xc2\x88ovĂˇnĂ­ souboru Debug\\CompilerIdC.tlog\\unsuccessfulbuild.
+        ProbĂ­hĂˇ aktualizace ÄŤasovĂ©ho razĂ­tka pro Debug\\CompilerIdC.tlog\\CompilerIdC.lastbuildstate.
+      SestavenĂ­ projektu C:\\Users\\emiln\\source\\repos\\Lidar_graphics_final\\build\\CMakeFiles\\3.30.4\\CompilerIdC\\CompilerIdC.vcxproj (s vĂ˝chozĂ­mi cĂ­li) bylo dokonÄŤeno.
+      
+      VytvĂˇĹ™enĂ­ sestavenĂ­ bylo ĂşspÄ›ĹˇnÄ› dokonÄŤeno.
+          0 upozornÄ›nĂ­
+          PoÄŤet chyb: 0
+      
+      UplynulĂ˝ ÄŤas 00:00:00.81
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.exe"
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.vcxproj"
+      
+      The C compiler identification is MSVC, found in:
+        C:/Users/emiln/source/repos/Lidar_graphics_final/build/CMakeFiles/3.30.4/CompilerIdC/CompilerIdC.exe
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Users/emiln/Documents/programming/cmake-3.30.4-windows-x86_64/share/cmake-3.30/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Users/emiln/Documents/programming/cmake-3.30.4-windows-x86_64/share/cmake-3.30/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Users/emiln/Documents/programming/cmake-3.30.4-windows-x86_64/share/cmake-3.30/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      MSBuild verze 17.11.9+a69bbaaf5 pro .NET Framework
+      VytvĂˇĹ™enĂ­ sestavenĂ­ bylo zahĂˇjeno 30.09.2024 14:24:10.
+      
+      Projekt C:\\Users\\emiln\\source\\repos\\Lidar_graphics_final\\build\\CMakeFiles\\3.30.4\\CompilerIdCXX\\CompilerIdCXX.vcxproj v uzlu 1 (vĂ˝chozĂ­ cĂ­le).
+      PrepareForBuild:
+        ProbĂ­hĂˇ vytvĂˇĹ™enĂ­ adresĂˇĹ™e Debug\\.
+        StrukturovanĂ˝ vĂ˝stup je povolenĂ˝. FormĂˇtovĂˇnĂ­ diagnostiky kompilĂˇtoru bude odrĂˇĹľet hierarchii chyb. DalĹˇĂ­ podrobnosti najdete na https://aka.ms/cpp/structured-output.
+        ProbĂ­hĂˇ vytvĂˇĹ™enĂ­ adresĂˇĹ™e Debug\\CompilerIdCXX.tlog\\.
+      InitializeBuildStatus:
+        ProbĂ­hĂˇ vytvĂˇĹ™enĂ­ souboru Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild v dĹŻsledku zadĂˇnĂ­ AlwaysCreate.
+        ProbĂ­hĂˇ aktualizace ÄŤasovĂ©ho razĂ­tka pro Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild.
+      ClCompile:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc143.pdb" /external:W0 /Gd /TP /FC /errorReport:queue CMakeCXXCompilerId.cpp
+        CMakeCXXCompilerId.cpp
+      Link:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdCXX.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdCXX.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdCXX.lib" /MACHINE:X64 Debug\\CMakeCXXCompilerId.obj
+        CompilerIdCXX.vcxproj -> C:\\Users\\emiln\\source\\repos\\Lidar_graphics_final\\build\\CMakeFiles\\3.30.4\\CompilerIdCXX\\CompilerIdCXX.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_CXX_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_CXX_COMPILER=C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        ProbĂ­hĂˇ odstraĹ\xc2\x88ovĂˇnĂ­ souboru Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild.
+        ProbĂ­hĂˇ aktualizace ÄŤasovĂ©ho razĂ­tka pro Debug\\CompilerIdCXX.tlog\\CompilerIdCXX.lastbuildstate.
+      SestavenĂ­ projektu C:\\Users\\emiln\\source\\repos\\Lidar_graphics_final\\build\\CMakeFiles\\3.30.4\\CompilerIdCXX\\CompilerIdCXX.vcxproj (s vĂ˝chozĂ­mi cĂ­li) bylo dokonÄŤeno.
+      
+      VytvĂˇĹ™enĂ­ sestavenĂ­ bylo ĂşspÄ›ĹˇnÄ› dokonÄŤeno.
+          0 upozornÄ›nĂ­
+          PoÄŤet chyb: 0
+      
+      UplynulĂ˝ ÄŤas 00:00:01.17
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.exe"
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.vcxproj"
+      
+      The CXX compiler identification is MSVC, found in:
+        C:/Users/emiln/source/repos/Lidar_graphics_final/build/CMakeFiles/3.30.4/CompilerIdCXX/CompilerIdCXX.exe
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Users/emiln/Documents/programming/cmake-3.30.4-windows-x86_64/share/cmake-3.30/Modules/CMakeDetermineCompilerABI.cmake:74 (try_compile)"
+      - "C:/Users/emiln/Documents/programming/cmake-3.30.4-windows-x86_64/share/cmake-3.30/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:5 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "C:/Users/emiln/source/repos/Lidar_graphics_final/build/CMakeFiles/CMakeScratch/TryCompile-xw2tot"
+      binary: "C:/Users/emiln/source/repos/Lidar_graphics_final/build/CMakeFiles/CMakeScratch/TryCompile-xw2tot"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/emiln/source/repos/Lidar_graphics_final/build/CMakeFiles/CMakeScratch/TryCompile-xw2tot'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_ebfc6.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild verze 17.11.9+a69bbaaf5 pro .NET Framework
+        VytvĂˇĹ™enĂ­ sestavenĂ­ bylo zahĂˇjeno 30.09.2024 14:24:12.
+        
+        Projekt C:\\Users\\emiln\\source\\repos\\Lidar_graphics_final\\build\\CMakeFiles\\CMakeScratch\\TryCompile-xw2tot\\cmTC_ebfc6.vcxproj v uzlu 1 (vĂ˝chozĂ­ cĂ­le).
+        PrepareForBuild:
+          ProbĂ­hĂˇ vytvĂˇĹ™enĂ­ adresĂˇĹ™e cmTC_ebfc6.dir\\Debug\\.
+          StrukturovanĂ˝ vĂ˝stup je povolenĂ˝. FormĂˇtovĂˇnĂ­ diagnostiky kompilĂˇtoru bude odrĂˇĹľet hierarchii chyb. DalĹˇĂ­ podrobnosti najdete na https://aka.ms/cpp/structured-output.
+          ProbĂ­hĂˇ vytvĂˇĹ™enĂ­ adresĂˇĹ™e C:\\Users\\emiln\\source\\repos\\Lidar_graphics_final\\build\\CMakeFiles\\CMakeScratch\\TryCompile-xw2tot\\Debug\\.
+          ProbĂ­hĂˇ vytvĂˇĹ™enĂ­ adresĂˇĹ™e cmTC_ebfc6.dir\\Debug\\cmTC_ebfc6.tlog\\.
+        InitializeBuildStatus:
+          ProbĂ­hĂˇ vytvĂˇĹ™enĂ­ souboru cmTC_ebfc6.dir\\Debug\\cmTC_ebfc6.tlog\\unsuccessfulbuild v dĹŻsledku zadĂˇnĂ­ AlwaysCreate.
+          ProbĂ­hĂˇ aktualizace ÄŤasovĂ©ho razĂ­tka pro cmTC_ebfc6.dir\\Debug\\cmTC_ebfc6.tlog\\unsuccessfulbuild.
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_ebfc6.dir\\Debug\\\\" /Fd"cmTC_ebfc6.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "C:\\Users\\emiln\\Documents\\programming\\cmake-3.30.4-windows-x86_64\\share\\cmake-3.30\\Modules\\CMakeCCompilerABI.c"
+          OptimalizujĂ­cĂ­ kompilĂˇtor C/C++ spoleÄŤnosti Microsoft (R) verze 19.41.34120 pro procesory x64
+          Copyright (C) Microsoft Corporation. VĹˇechna prĂˇva vyhrazena.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_ebfc6.dir\\Debug\\\\" /Fd"cmTC_ebfc6.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "C:\\Users\\emiln\\Documents\\programming\\cmake-3.30.4-windows-x86_64\\share\\cmake-3.30\\Modules\\CMakeCCompilerABI.c"
+          CMakeCCompilerABI.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Users\\emiln\\source\\repos\\Lidar_graphics_final\\build\\CMakeFiles\\CMakeScratch\\TryCompile-xw2tot\\Debug\\cmTC_ebfc6.exe" /INCREMENTAL /ILK:"cmTC_ebfc6.dir\\Debug\\cmTC_ebfc6.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/emiln/source/repos/Lidar_graphics_final/build/CMakeFiles/CMakeScratch/TryCompile-xw2tot/Debug/cmTC_ebfc6.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/emiln/source/repos/Lidar_graphics_final/build/CMakeFiles/CMakeScratch/TryCompile-xw2tot/Debug/cmTC_ebfc6.lib" /MACHINE:X64  /machine:x64 cmTC_ebfc6.dir\\Debug\\CMakeCCompilerABI.obj
+          cmTC_ebfc6.vcxproj -> C:\\Users\\emiln\\source\\repos\\Lidar_graphics_final\\build\\CMakeFiles\\CMakeScratch\\TryCompile-xw2tot\\Debug\\cmTC_ebfc6.exe
+        FinalizeBuildStatus:
+          ProbĂ­hĂˇ odstraĹ\xc2\x88ovĂˇnĂ­ souboru cmTC_ebfc6.dir\\Debug\\cmTC_ebfc6.tlog\\unsuccessfulbuild.
+          ProbĂ­hĂˇ aktualizace ÄŤasovĂ©ho razĂ­tka pro cmTC_ebfc6.dir\\Debug\\cmTC_ebfc6.tlog\\cmTC_ebfc6.lastbuildstate.
+        SestavenĂ­ projektu C:\\Users\\emiln\\source\\repos\\Lidar_graphics_final\\build\\CMakeFiles\\CMakeScratch\\TryCompile-xw2tot\\cmTC_ebfc6.vcxproj (s vĂ˝chozĂ­mi cĂ­li) bylo dokonÄŤeno.
+        
+        VytvĂˇĹ™enĂ­ sestavenĂ­ bylo ĂşspÄ›ĹˇnÄ› dokonÄŤeno.
+            0 upozornÄ›nĂ­
+            PoÄŤet chyb: 0
+        
+        UplynulĂ˝ ÄŤas 00:00:00.81
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Users/emiln/Documents/programming/cmake-3.30.4-windows-x86_64/share/cmake-3.30/Modules/CMakeDetermineCompilerABI.cmake:218 (message)"
+      - "C:/Users/emiln/Documents/programming/cmake-3.30.4-windows-x86_64/share/cmake-3.30/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(\\.[a-z]+)?|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(\\.[a-z]+)?|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'C': C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/HostX64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Users/emiln/Documents/programming/cmake-3.30.4-windows-x86_64/share/cmake-3.30/Modules/Internal/CMakeDetermineLinkerId.cmake:40 (message)"
+      - "C:/Users/emiln/Documents/programming/cmake-3.30.4-windows-x86_64/share/cmake-3.30/Modules/CMakeDetermineCompilerABI.cmake:255 (cmake_determine_linker_id)"
+      - "C:/Users/emiln/Documents/programming/cmake-3.30.4-windows-x86_64/share/cmake-3.30/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      Running the C compiler's linker: "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.41.34120.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Users/emiln/Documents/programming/cmake-3.30.4-windows-x86_64/share/cmake-3.30/Modules/CMakeDetermineCompilerABI.cmake:74 (try_compile)"
+      - "C:/Users/emiln/Documents/programming/cmake-3.30.4-windows-x86_64/share/cmake-3.30/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:5 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "C:/Users/emiln/source/repos/Lidar_graphics_final/build/CMakeFiles/CMakeScratch/TryCompile-w9jihr"
+      binary: "C:/Users/emiln/source/repos/Lidar_graphics_final/build/CMakeFiles/CMakeScratch/TryCompile-w9jihr"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/Ob0 /Od /RTC1"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/emiln/source/repos/Lidar_graphics_final/build/CMakeFiles/CMakeScratch/TryCompile-w9jihr'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_a617f.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild verze 17.11.9+a69bbaaf5 pro .NET Framework
+        VytvĂˇĹ™enĂ­ sestavenĂ­ bylo zahĂˇjeno 30.09.2024 14:24:13.
+        
+        Projekt C:\\Users\\emiln\\source\\repos\\Lidar_graphics_final\\build\\CMakeFiles\\CMakeScratch\\TryCompile-w9jihr\\cmTC_a617f.vcxproj v uzlu 1 (vĂ˝chozĂ­ cĂ­le).
+        PrepareForBuild:
+          ProbĂ­hĂˇ vytvĂˇĹ™enĂ­ adresĂˇĹ™e cmTC_a617f.dir\\Debug\\.
+          StrukturovanĂ˝ vĂ˝stup je povolenĂ˝. FormĂˇtovĂˇnĂ­ diagnostiky kompilĂˇtoru bude odrĂˇĹľet hierarchii chyb. DalĹˇĂ­ podrobnosti najdete na https://aka.ms/cpp/structured-output.
+          ProbĂ­hĂˇ vytvĂˇĹ™enĂ­ adresĂˇĹ™e C:\\Users\\emiln\\source\\repos\\Lidar_graphics_final\\build\\CMakeFiles\\CMakeScratch\\TryCompile-w9jihr\\Debug\\.
+          ProbĂ­hĂˇ vytvĂˇĹ™enĂ­ adresĂˇĹ™e cmTC_a617f.dir\\Debug\\cmTC_a617f.tlog\\.
+        InitializeBuildStatus:
+          ProbĂ­hĂˇ vytvĂˇĹ™enĂ­ souboru cmTC_a617f.dir\\Debug\\cmTC_a617f.tlog\\unsuccessfulbuild v dĹŻsledku zadĂˇnĂ­ AlwaysCreate.
+          ProbĂ­hĂˇ aktualizace ÄŤasovĂ©ho razĂ­tka pro cmTC_a617f.dir\\Debug\\cmTC_a617f.tlog\\unsuccessfulbuild.
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_a617f.dir\\Debug\\\\" /Fd"cmTC_a617f.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TP /errorReport:queue "C:\\Users\\emiln\\Documents\\programming\\cmake-3.30.4-windows-x86_64\\share\\cmake-3.30\\Modules\\CMakeCXXCompilerABI.cpp"
+          OptimalizujĂ­cĂ­ kompilĂˇtor C/C++ spoleÄŤnosti Microsoft (R) verze 19.41.34120 pro procesory x64
+          Copyright (C) Microsoft Corporation. VĹˇechna prĂˇva vyhrazena.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_a617f.dir\\Debug\\\\" /Fd"cmTC_a617f.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TP /errorReport:queue "C:\\Users\\emiln\\Documents\\programming\\cmake-3.30.4-windows-x86_64\\share\\cmake-3.30\\Modules\\CMakeCXXCompilerABI.cpp"
+          CMakeCXXCompilerABI.cpp
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Users\\emiln\\source\\repos\\Lidar_graphics_final\\build\\CMakeFiles\\CMakeScratch\\TryCompile-w9jihr\\Debug\\cmTC_a617f.exe" /INCREMENTAL /ILK:"cmTC_a617f.dir\\Debug\\cmTC_a617f.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/emiln/source/repos/Lidar_graphics_final/build/CMakeFiles/CMakeScratch/TryCompile-w9jihr/Debug/cmTC_a617f.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/emiln/source/repos/Lidar_graphics_final/build/CMakeFiles/CMakeScratch/TryCompile-w9jihr/Debug/cmTC_a617f.lib" /MACHINE:X64  /machine:x64 cmTC_a617f.dir\\Debug\\CMakeCXXCompilerABI.obj
+          cmTC_a617f.vcxproj -> C:\\Users\\emiln\\source\\repos\\Lidar_graphics_final\\build\\CMakeFiles\\CMakeScratch\\TryCompile-w9jihr\\Debug\\cmTC_a617f.exe
+        FinalizeBuildStatus:
+          ProbĂ­hĂˇ odstraĹ\xc2\x88ovĂˇnĂ­ souboru cmTC_a617f.dir\\Debug\\cmTC_a617f.tlog\\unsuccessfulbuild.
+          ProbĂ­hĂˇ aktualizace ÄŤasovĂ©ho razĂ­tka pro cmTC_a617f.dir\\Debug\\cmTC_a617f.tlog\\cmTC_a617f.lastbuildstate.
+        SestavenĂ­ projektu C:\\Users\\emiln\\source\\repos\\Lidar_graphics_final\\build\\CMakeFiles\\CMakeScratch\\TryCompile-w9jihr\\cmTC_a617f.vcxproj (s vĂ˝chozĂ­mi cĂ­li) bylo dokonÄŤeno.
+        
+        VytvĂˇĹ™enĂ­ sestavenĂ­ bylo ĂşspÄ›ĹˇnÄ› dokonÄŤeno.
+            0 upozornÄ›nĂ­
+            PoÄŤet chyb: 0
+        
+        UplynulĂ˝ ÄŤas 00:00:00.86
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Users/emiln/Documents/programming/cmake-3.30.4-windows-x86_64/share/cmake-3.30/Modules/CMakeDetermineCompilerABI.cmake:218 (message)"
+      - "C:/Users/emiln/Documents/programming/cmake-3.30.4-windows-x86_64/share/cmake-3.30/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(\\.[a-z]+)?|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(\\.[a-z]+)?|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'CXX': C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/HostX64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Users/emiln/Documents/programming/cmake-3.30.4-windows-x86_64/share/cmake-3.30/Modules/Internal/CMakeDetermineLinkerId.cmake:40 (message)"
+      - "C:/Users/emiln/Documents/programming/cmake-3.30.4-windows-x86_64/share/cmake-3.30/Modules/CMakeDetermineCompilerABI.cmake:255 (cmake_determine_linker_id)"
+      - "C:/Users/emiln/Documents/programming/cmake-3.30.4-windows-x86_64/share/cmake-3.30/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      Running the CXX compiler's linker: "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.41.34120/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.41.34120.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+...

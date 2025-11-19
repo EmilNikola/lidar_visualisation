@@ -1,0 +1,10 @@
+^C:\USERS\EMILN\SOURCE\REPOS\LIDAR_GRAPHICS_FINAL\BUILD\CMAKEFILES\7B4B8D2412D4DA631BC5D52908825C30\GENERATE.STAMP.RULE
+setlocal
+C:\Users\emiln\Documents\programming\cmake-3.30.4-windows-x86_64\bin\cmake.exe -SC:/Users/emiln/source/repos/Lidar_graphics_final -BC:/Users/emiln/source/repos/Lidar_graphics_final/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/emiln/source/repos/Lidar_graphics_final/build/Lidar_graphics_final.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
